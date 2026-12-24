@@ -19,6 +19,7 @@ small{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:7
 .info,.demo,.private{padding:clamp(24px,4vw,44px)}
 .info h3{font-size:36px;letter-spacing:-1.8px;margin-top:12px}
 .info p{margin:4px 0 22px}
+.launch{display:inline-block;padding:11px 18px;background:#5635c3;color:white;font-weight:600;border-radius:10px;margin-top:18px}.launch:hover{color:white;background:#402699}
 .art{display:grid;place-items:center;min-height:225px;position:relative;overflow:hidden;background:radial-gradient(circle at 42% 35%,#a894ff,#6342dc 53%,#302175)}
 .art b,.art i{position:absolute;color:#fff;line-height:1;font:155px/1 Georgia,serif}
 .art i{font-size:42px;transform:translate(65px,-58px)}
