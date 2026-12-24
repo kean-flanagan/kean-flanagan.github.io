@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Glimmer · Kean &amp; Trinh</title>
+<link rel="stylesheet" href="../portfolio.css">
+</head>
+<body>
+<header><nav><a href="../../">Kean <span>&amp;</span> Trinh</a><div><a href="../index.html">Kean</a><a href="https://github.com/kean-flanagan">GitHub ↗</a></div></nav></header>
+<main>
+<section class="intro"><a href="../">← Kean’s projects</a>
+<h1>Glimmer<span>.</span></h1>
+<p>I wanted to text a model running on my home PC, then pick up the same conversation at my desk.</p></section>
+<section class="demo" aria-label="Illustrative example, not a live chat">
+<div class="head"><strong>✦ &nbsp;Glimmer</strong><small>Sample conversation</small></div>
+<div class="mine">What did we decide to build first?</div>
+<p><b>✦</b> &nbsp;A WhatsApp bridge. Start with one message, send it to the model on your PC, then return the answer to your phone.</p>
+<div class="mine">And after that?</div>
+<p><b>✦</b> &nbsp;A desktop view so you can search past conversations and keep working from the same thread.</p>
+</section>
+<h2>How it works</h2>
+<div class="row"><small>01</small><div><h3>From my phone</h3><p>A Node.js service listens for requests in my WhatsApp self-chat. LM Studio runs the model on my PC and the bridge delivers the reply.</p></div></div>
+<div class="row"><small>02</small><div><h3>Back at my desk</h3><p>The web dashboard shares the active thread with WhatsApp. SQLite keeps a searchable archive, while summaries and saved notes help the model follow longer conversations.</p></div></div>
+<div class="row"><small>03</small><div><h3>One approval per action</h3><p>I can request a Windows task, such as checking memory usage. The bridge asks for my approval before it runs the task.</p></div></div>
+<div class="private"><h3>Private dashboard</h3><p>The working app is for my own devices. This public demo uses sample messages.</p></div></main>
+<footer><a href="../../">← Shared homepage</a><span>Kean Flanagan</span></footer>
+</body></html>
