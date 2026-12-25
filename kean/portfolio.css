@@ -1,33 +1,33 @@
 *{box-sizing:border-box}
-body{margin:0;background:#fafafe;color:#191a31;font:16px/1.6 system-ui,sans-serif}
+body{margin:0;background:#fafafa;color:#1c1c1c;font:16px/1.6 system-ui,sans-serif}
 main,nav,footer{width:min(920px,89%);margin:auto}
 nav,footer,.head,nav div{display:flex;align-items:center;justify-content:space-between;gap:24px}
-header{background:white;border-bottom:1px solid #e6e6ef}
+header{background:white;border-bottom:1px solid #e7e7e7}
 nav{height:72px;font-size:15px}nav>a{font-weight:750;font-size:19px;letter-spacing:-.7px}
-a{color:inherit;text-decoration:none}a:hover,strong,b,small,h1 span,nav span,.intro a{color:#5b40ca}
+a{color:inherit;text-decoration:none}a:hover,strong,b,small,h1 span,nav span,.intro a{color:#555}a:focus-visible{outline:2px solid #1c1c1c;outline-offset:3px}
 .intro{padding:68px 0 50px}
 h1,h2,h3,p{margin:0}
 h1{font-size:clamp(42px,7vw,80px);letter-spacing:-.065em;line-height:1.1;margin:15px 0 21px}
 h2{margin:24px 0 18px;font-size:26px;letter-spacing:-1px}
 h3{font-size:21px;letter-spacing:-.6px}
-p{color:#55576c;max-width:640px}
+p{color:#595959;max-width:640px}
 .intro p{font-size:clamp(18px,2.4vw,23px);line-height:1.5}
 small{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700}
-.feature,.demo,.private{border-radius:23px;border:1px solid #e4e2f1;overflow:hidden;background:white}
+.feature,.demo,.private{border-radius:23px;border:1px solid #e4e4e4;overflow:hidden;background:white}
 .feature{display:grid;grid-template-columns:42% auto;transition:.2s}
-.feature:hover{border-color:#9074fa;box-shadow:0 10px 36px #36239010}
+.feature:hover{border-color:#858585;box-shadow:0 10px 36px #00000010}
 .info,.demo,.private{padding:clamp(24px,4vw,44px)}
 .info h3{font-size:36px;letter-spacing:-1.8px;margin-top:12px}
 .info p{margin:4px 0 22px}
-.launch{display:inline-block;padding:11px 18px;background:#5635c3;color:white;font-weight:600;border-radius:10px;margin-top:18px}.launch:hover{color:white;background:#402699}
-.art{display:grid;place-items:center;min-height:225px;position:relative;overflow:hidden;background:radial-gradient(circle at 42% 35%,#a894ff,#6342dc 53%,#302175)}
+.launch{display:inline-block;padding:11px 18px;background:#4a4a4a;color:white;font-weight:600;border-radius:10px;margin-top:18px}.launch:hover{color:white;background:#333}.intro .launch{color:white}
+.art{display:grid;place-items:center;min-height:225px;position:relative;overflow:hidden;background:radial-gradient(circle at 42% 35%,#8c8c8c,#555 53%,#2b2b2b)}
 .art b,.art i{position:absolute;color:#fff;line-height:1;font:155px/1 Georgia,serif}
 .art i{font-size:42px;transform:translate(65px,-58px)}
 .orbit,.orbit:before,.orbit:after{position:absolute;width:340px;height:140px;border-radius:100%;border:1px solid #ffffff70;transform:rotate(-32deg)}
 .orbit:before,.orbit:after{content:"";transform:rotate(60deg)}.orbit:after{transform:rotate(-60deg)}
-footer{margin:65px auto 28px;border-top:1px solid #dedee9;padding-top:23px;font-size:14px;color:#616277}
-.demo{margin-bottom:50px}.head{border-bottom:1px solid #eeeeff;padding-bottom:16px}.head strong{font-size:20px}
-.mine{background:#efeaff;padding:13px 19px;width:fit-content;max-width:88%;margin:24px 0 20px auto;border-radius:20px 20px 5px}
-.demo p{color:#26263e}.row{display:grid;grid-template-columns:55px auto;padding:22px 0;border-top:1px solid #e4e2f1}
-.row small{margin-top:7px}.private{margin-top:28px;background:#f0edff}
+footer{margin:65px auto 28px;border-top:1px solid #dfdfdf;padding-top:23px;font-size:14px;color:#636363}
+.demo{margin-bottom:50px}.head{border-bottom:1px solid #efefef;padding-bottom:16px}.head strong{font-size:20px}
+.mine{background:#ececec;padding:13px 19px;width:fit-content;max-width:88%;margin:24px 0 20px auto;border-radius:20px 20px 5px}
+.demo p{color:#282828}.row{display:grid;grid-template-columns:55px auto;padding:22px 0;border-top:1px solid #e4e4e4}
+.row small{margin-top:7px}.private{margin-top:28px;background:#efefef}
 @media(max-width:650px){.feature{grid-template-columns:1fr}.intro{padding:42px 0 18px}nav div,footer,.head{gap:12px}nav>a{font-size:16px}.head small{font-size:10px;text-align:right}.row{grid-template-columns:36px auto}.demo{margin:18px 0}.art{min-height:245px}}
