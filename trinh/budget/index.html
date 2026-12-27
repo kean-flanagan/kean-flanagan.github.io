@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; form-action 'none'; base-uri 'none'">
+<title>Monthly budget · Kean &amp; Trinh</title>
+<link rel="stylesheet" href="/budget/budget.css">
+</head>
+<body>
+<div class="page" id="budget">
+  <header class="site-header">
+    <a class="home-link" id="home-link" href="/">Kean &amp; Trinh</a>
+    <button class="text-button" id="clear" type="button">Clear amounts</button>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1>Monthly budget</h1>
+      <nav class="views" id="views" aria-label="View">
+        <button type="button" aria-pressed="true">Combined</button>
+        <button type="button" aria-pressed="false">Kean</button>
+        <button type="button" aria-pressed="false">Trinh</button>
+      </nav>
+    </div>
+
+    <div class="notice"><span><strong>Sample budget.</strong> Changes last until you reload.</span><a id="private-link" href="https://glimmer.keantrinh.me/trinh/budget/">Open saved budget →</a></div>
+    <noscript><p>This budget needs JavaScript to show and calculate amounts.</p></noscript>
+
+    <section aria-label="Budget summary">
+      <dl class="totals" aria-live="polite">
+        <div class="primary"><dt>Left to allocate</dt><dd id="total-left">—</dd></div>
+        <div><dt>Income</dt><dd id="total-income">—</dd></div>
+        <div><dt>Expenses</dt><dd id="total-expenses">—</dd></div>
+      </dl>
+      <div class="allocation-bar" aria-hidden="true">
+        <span class="is-expenses" id="bar-expenses"></span>
+        <span class="is-savings" id="bar-savings"></span>
+      </div>
+      <div class="legend">
+        <p><span class="swatch is-expenses" aria-hidden="true"></span>Expenses <b id="legend-expenses">—</b></p>
+        <p><span class="swatch is-savings" aria-hidden="true"></span>Savings goal <b id="legend-savings">—</b></p>
+        <p><span class="swatch is-open" id="open-swatch" aria-hidden="true"></span><span id="hint" role="status"></span></p>
+      </div>
+    </section>
+
+    <div class="people" id="people"></div>
+  </main>
+
+  <footer class="notes">
+    <p>Enter each person’s share of shared bills once. Savings are set aside before calculating the remaining balance.</p>
+    <p>All three views share this tab and are visible to anyone using it. No accounts are connected.</p>
+  </footer>
+</div>
+
+<script src="/budget/budget.js"></script>
+</body>
+</html>
