@@ -4,21 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Trinh | keantrinh.me</title>
-  <link rel="stylesheet" href="../style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Aldrich&family=Chewy&family=M+PLUS+1+Code&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="trinh.css">
 </head>
 <body>
+  <div class="screen">
+    <header>
+      <a href="../">← home</a>
+      <nav><a href="#about">About me</a><a href="#works">My Works</a></nav>
+    </header>
 
-  <main>
-    <section class="hero">
-      <h1>Trinh</h1>
-      <p><a href="budget/">Monthly budget →</a></p>
-      <a href="../">← Kean &amp; Trinh home</a>
-    </section>
-  </main>
+    <main>
+      <h1 aria-label="Portfolio 2026">
+        <!-- Export the 3D lettering from Figma as trinh/portfolio.png (transparent); the colored text shows until then -->
+        <img src="portfolio.png" alt="" onerror="this.nextElementSibling.hidden=false;this.remove()">
+        <span class="word" aria-hidden="true" hidden><b>P</b><b>o</b><b>r</b><b>t</b><b>f</b><b>o</b><b>L</b><b>i</b><b>o</b></span>
+      </h1>
+      <p class="year" aria-hidden="true"><span>2</span><span>0</span><span>2</span><span>6</span></p>
+    </main>
 
-  <footer>
-    <p>&copy; 2026 Kean and Trinh</p>
-  </footer>
+    <footer>
+      <a href="mailto:cihnguyen0912@gmail.com">cihnguyen0912@gmail.com</a>
+      <span>graphic designer</span>
+    </footer>
+  </div>
 
+  <section id="about"><h2>About me</h2><p>Graphic designer.</p></section>
+  <section id="works"><h2>My Works</h2><p><a href="budget/">Monthly budget →</a></p></section>
 </body>
 </html>
